@@ -1,0 +1,111 @@
+Ngày 1: Cơ Chế Vận Hành Dưới Nền (JS Under The Hood)
+
+
+Mục tiêu: Hiểu chính xác cách trình duyệt đọc và chạy code của bạn để không bao giờ bị bất ngờ bởi lỗi logic.
+
+Kiến thức trọng tâm:
+
+Execution Context (Bối cảnh thực thi): Gồm hai giai đoạn là Creation phase (khởi tạo, cấp phát bộ nhớ) và Execution phase (chạy code).
+
+Hoisting: Bản chất tại sao có thể gọi hàm trước khi định nghĩa, sự khác biệt giữa var (bị hoisting và gán giá trị undefined) với let/const (nằm trong vùng Temporal Dead Zone - TDZ).
+
+Call Stack & Memory Heap: Nơi lưu trữ các hàm đang thực thi và nơi lưu trữ vùng nhớ của Object/Array.
+
+Bài tập thực hành: Tự viết một đoạn code phức tạp lồng ghép giữa biến var, let, function và dự đoán kết quả đầu ra trước khi chạy thử trên console.
+==================================================
+
+Ngày 2: Làm Chủ Phạm Vi & Closure (Bệ Phóng Cho React Hooks)
+
+
+
+Mục tiêu: Nắm vững Closure vì toàn bộ các Hooks trong React (useState, useEffect) đều hoạt động dựa trên cơ chế này.
+
+Kiến thức trọng tâm:
+
+Scope Chain: Cơ chế tìm kiếm biến từ trong ra ngoài (Global, Function, Block Scope).
+
+Lexical Scoping: Phạm vi của một biến được xác định bởi vị trí nó được định nghĩa trong mã nguồn, chứ không phải vị trí nó được gọi.
+
+Closure: Hiện tượng một hàm "ghi nhớ" môi trường nơi nó được tạo ra, ngay cả khi được thực thi ở một nơi khác.
+
+Bài tập thực hành: Tự viết một hàm createCounter() có thể tăng/giảm giá trị của một biến "tư nhân" (private variable) mà bên ngoài không thể can thiệp trực
+ tiếp được.
+==================================================
+
+
+Ngày 3: Prototype & Từ Khóa this Đầy Ma Mị
+Mục tiêu: Hiểu cách JavaScript kế thừa dữ liệu và cách điều khiển ngữ cảnh của hàm.
+
+Kiến thức trọng tâm:
+
+Prototypal Inheritance: Mọi Object trong JS đều có một liên kết ngầm đến một Object khác gọi là [[Prototype]].
+
+Từ khóa this: Giá trị của this không cố định, nó phụ thuộc vào cách hàm được gọi (Default binding, Implicit binding, Explicit binding, New binding).
+
+Arrow Function vs Normal Function: Tại sao Arrow function không có this riêng mà phải đi "mượn" từ bên ngoài.
+
+Bài tập thực hành: Dùng .bind(), .call(), và .apply() để ép một hàm chạy với một đối tượng this bất kỳ do bạn chỉ định.
+
+
+==================================================
+
+Ngày 4: Bậc Thầy Xử Lý Mảng & Tư Duy Bất Biến (Immutability)
+Mục tiêu: Thành thạo cách biến đổi dữ liệu mà không làm thay đổi dữ liệu gốc (đây là quy tắc sống còn trong React State).
+
+Kiến thức trọng tâm:
+
+Pass by Value vs Pass by Reference: Tại sao [] === [] lại trả về false. Cách copy một Object/Array (Shallow copy vs Deep copy).
+
+Array Methods nâng cao: Thực hành nhuần nhuyễn map, filter, và đặc biệt là reduce (dùng để gộp mảng, phân nhóm dữ liệu).
+
+Bài tập thực hành: Cho một mảng danh sách sản phẩm lộn xộn, dùng reduce để nhóm chúng lại theo danh mục (Category) mà không dùng bất kỳ vòng lặp for hay while nào.
+
+
+==================================================
+
+Ngày 5: Event Loop & Xử Lý Bất Đồng Bộ Sâu Sắc
+Mục tiêu: Hiểu cách JS xử lý các tác vụ tốn thời gian (như gọi API) mà không làm đơ giao diện.
+
+Kiến thức trọng tâm:
+
+Event Loop: Cách Call Stack phối hợp với Web APIs, Microtask Queue (Promise), và Macrotask Queue (setTimeout). Thao tác nào được ưu tiên chạy trước?
+
+Promise Chaining: Cách kết chuỗi các Promise để xử lý các tác vụ liên tiếp.
+
+Async/Await & Error Handling: Viết code bất đồng bộ trông giống như đồng bộ và cách bắt lỗi bằng try/catch.
+
+Bài tập thực hành: Viết một hàm mô phỏng việc gọi 3 API khác nhau: API 2 cần dữ liệu của API 1, còn API 3 chạy độc lập. Sử dụng cả Promise.all và async/await để tối ưu thời gian phản hồi.
+
+
+==================================================
+
+Ngày 6: JavaScript Hiện Đại (ES6+) & Đóng Gói Mã Nguồn
+Mục tiêu: Quét sạch các cú pháp viết tắt và cách tổ chức file mà React sử dụng 100%.
+
+Kiến thức trọng tâm:
+
+Destructuring & Rest/Spread: Kỹ thuật bóc tách dữ liệu nhanh từ Object/Array phức tạp.
+
+ES Modules: Cách chia nhỏ dự án thành các file độc lập sử dụng export default, export named, và import.
+
+Optional Chaining (?.) & Nullish Coalescing (??): Cách an toàn để truy cập thuộc tính sâu của Object mà không sợ bị crash app.
+
+Bài tập thực hành: Cấu hình một file JS nhỏ, export một số hàm tiện ích ra ngoài, tạo một file khác để import vào sử dụng, kết hợp cú pháp bóc tách dữ liệu (destructuring) ngay tại tham số của hàm.
+
+
+==================================================
+
+Ngày 7: Trận Chiến Cuối Cùng – Thử Thách Tổng Hợp
+Mục tiêu: Kết hợp toàn bộ kiến thức của 6 ngày trước để tự tay xây dựng một hệ thống nhỏ.
+
+Thử thách: Tự viết một thư viện quản lý trạng thái mini (giống như một phiên bản siêu tối giản của Redux hoặc useState) có tên là createStore.
+
+Nó phải dùng Closure để giữ trạng thái (state).
+
+Nó phải có hàm getState() để lấy dữ liệu.
+
+Nó phải có hàm updateState() để cập nhật dữ liệu một cách Bất biến (Immutable).
+
+Nó phải cho phép đăng ký các hàm lắng nghe (listeners) để tự động chạy lại mỗi khi state thay đổi.
+
+Nguyên tắc của tuần này: Học đến đâu, mở Tab Console trên trình duyệt hoặc dùng Node.js gõ code đến đó. Sai ở đâu, debug ở đó.

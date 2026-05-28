@@ -1,0 +1,74 @@
+THIẾT LẬP KHUNG CHIẾN ĐẤU 7 NGÀY
+1. Điều kiện học (Prerequisites)
+Vì chúng ta đi thẳng vào bản chất nâng cao, tôi mặc định bạn đã có:
+
+Biết cú pháp cơ bản của JS (khai báo biến, vòng lặp for/while, câu lệnh if/else, viết một function cơ bản).
+
+Đã từng làm việc với HTML/CSS ở mức cơ bản (hiểu thẻ dive, class, id để sau này hiển thị kết quả lên giao diện).
+
+Một tinh thần sẵn sàng chịu đựng việc "gãy tư duy" cũ để xây dựng tư duy mới.
+
+2. Mục tiêu đặt ra (Milestones)
+Mục tiêu tối thượng: Đọc code React hiểu ngay tại sao nó viết như vậy, tự sửa được 80% lỗi logic mà không cần tra Google, và đủ trình độ sử dụng TypeScript song song với React.
+
+Sau khi kết thúc 7 ngày, bạn BẮT BUỘC phải nắm vững:
+
+Cơ chế chạy ngầm của JS (Event Loop, Call Stack, V8 Engine).
+
+Cách viết code theo tư duy Bất biến (Immutability) và Pure Function (2 chân trụ của React).
+
+Làm chủ hoàn toàn xử lý bất đồng bộ (Async/Await, Promise) để sẵn sàng gọi API trong React.
+
+Thuộc lòng và vận dụng nhuần nhuyễn toàn bộ cú pháp ES6+.
+
+3. Cơ chế xử lý: "Nếu tôi chưa vững thì phải làm sao?"
+Học cuốn chiếu (chắc phần nào vững phần đó). Nếu một ngày bạn thấy quá ngợp:
+
+Báo ngay cho tôi: Tôi sẽ không chuyển sang ngày tiếp theo. Chúng ta sẽ dừng lại ở chủ đề đó, tôi sẽ đổi cách tiếp cận, lấy ví dụ thực tế hơn (bằng hình ảnh hoặc so sánh đời sống) và tăng cường bài tập nhỏ cho đến khi bạn tự giải được mới đi tiếp.
+
+Cơ chế "Hỏi - Đáp": Trong quá trình tự học 5 tiếng, bất cứ dòng code nào chạy ra kết quả không giống bạn nghĩ, hãy paste vào đây và hỏi: "Tại sao dòng này lại ra thế này?". Tôi sẽ mổ xẻ từng byte bộ nhớ cho bạn thấy.
+
+⏱️ TỐI ƯU HÓA 5 TIẾNG/NGÀY CỦA ĐẠT
+Với 5 tiếng mỗi ngày, chúng ta sẽ chia theo công thức 1 - 3 - 1 (Cực kỳ nghiêm ngặt):
+
+Tiếng 1 (Học Lý Thuyết & Bản Chất cùng Mentor): Đọc bài giảng của tôi, tương tác, đặt câu hỏi cho những phần chưa hiểu rõ.
+
+Tiếng 2 - 3 - 4 (Thực Hành Độc Lập - 3 Tiếng Cốt Lõi):
+
+Tự gõ lại toàn bộ ví dụ trong bài học (không copy-paste).
+
+Làm bài tập thách thức tôi giao.
+
+Cố tình viết code cho nó SAI đi để xem trình duyệt báo lỗi gì (đây là cách học thuộc lỗi nhanh nhất).
+
+Tiếng 5 (Review & Chốt Hạ): Gửi kết quả bài tập cho tôi, tôi sẽ "code review" (chỉ ra chỗ nào viết tối, chỗ nào viết chưa đẹp, chỗ nào có nguy cơ gây lỗi ngầm) và chốt kiến thức để chuẩn bị cho ngày hôm sau.
+
+
+
+
+
+
+
+
+==============================================================================================================================
+
+GIẢI PHÁP: FILE NHẬT KÝ HỌC TẬP (PROGRESS LOG)
+Bạn hãy tạo một file Note (Notepad, Word, Notion, hoặc một file .txt ngay trong VS Code) đặt tên là JS_React_Mastery_Log.txt.
+
+Cuối mỗi ngày học (ở Tiếng thứ 5 - Giờ Review), bạn và tôi sẽ cùng tổng kết lại một đoạn mã ngắn (gọi là State Tokens). Đoạn mã này sẽ có cấu trúc như sau:
+
+Plaintext
+### [JS-REACT MASTERY LOG] ###
+- Cấp độ hiện tại: Ngày 1 (Execution Context & Hoisting)
+- Trạng thái: [Đang học / Đã hoàn thành / Cần học lại]
+- Điểm Đạt đã vững: (Ví dụ: Đã hiểu cách var bị hoisting thành undefined)
+- Điểm Đạt còn yếu: (Ví dụ: Còn nhầm lẫn về Temporal Dead Zone của let)
+- Bài tập ngày tiếp theo: [Tên bài tập]
+- Ghi chú đặc biệt: (Ví dụ: Đạt có 5 tiếng/ngày từ 18h - 23h)
+##############################
+Bạn cần làm gì vào đầu ngày hôm sau?
+Khi bắt đầu buổi học của ngày tiếp theo (hoặc khi mở một phiên chat mới), việc đầu tiên bạn cần làm là Copy đoạn Log của ngày hôm trước và gửi cho tôi kèm theo câu lệnh:
+
+"Đây là Progress Log của tôi. Hãy đọc nó để tiếp tục đóng vai Mentor 10s năm kinh nghiệm hướng dẫn tôi học bước tiếp theo."
+
+Ngay lập tức, tôi sẽ nạp lại toàn bộ ngữ cảnh, biết bạn là ai, bạn đang học đến đâu, hôm qua bạn hổng kiến thức nào để kiểm tra bài cũ ngay lập tức mà không lệch đi một li nào so với lộ trình.

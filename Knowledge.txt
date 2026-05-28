@@ -1,0 +1,38 @@
+Trụ Cột 1: Cơ Chế Vận Hành Dưới Nền Tảng (JS Under The Hood)
+Đây là phần phân biệt giữa một lập trình viên copy-paste code và một Master. Bạn cần hiểu trình duyệt và JavaScript Engine (như V8) thực thi code của bạn như thế nào.
+
+Execution Context & Call Stack: Hiểu cách JS tạo ra môi trường để chạy code, cơ chế quản lý các hàm đang thực thi thông qua Call Stack, và hiện tượng Hoisting (biến và hàm được đưa lên đầu phạm vi).
+
+Scope & Closure:
+
+Phân biệt rõ ràng Global Scope, Function Scope và Block Scope (let, const).
+
+Closure: Khái niệm một hàm có thể nhớ và truy cập vào phạm vi của nó ngay cả khi nó được thực thi bên ngoài phạm vi đó. Đây là nền tảng cốt lõi của React Hooks (cách mà useState ghi nhớ giá trị qua các lần render).
+
+Prototype & Prototypal Inheritance: Cách JavaScript thực hiện kế thừa thông qua chuỗi prototype, thay vì Class hướng đối tượng truyền thống (Class trong JS thực chất chỉ là "Cú pháp bóng bẩy" - Syntactic Sugar dựa trên Prototype).
+
+Event Loop & Asynchronous: Cơ chế Single-threaded (đơn luồng) của JS xử lý các tác vụ bất đồng bộ thế nào. Bạn phải phân biệt rõ Microtask Queue (Promises, queueMicrotask) và Macrotask Queue (setTimeout, setInterval), cách chúng tương tác với Call Stack.
+
+
+
+=====================================================================================================
+Trụ Cột 2: JavaScript Hiện Đại (ES6+) Cực Kỳ Thành Thạo
+React viết hoàn toàn bằng ES6+. Bạn cần viết những cú pháp này mượt mà như một bản năng:
+
+Destructuring, Rest & Spread operators: Sử dụng thành thạo với cả Array và Object. Trong React, bạn sẽ dùng nó liên tục khi truyền props hoặc cập nhật state kiểu Immutable (bất biến).
+
+Array Methods bậc cao: Nắm lòng bàn tay map(), filter(), reduce(), find(), some(), every(). Bạn phải giải được bài toán biến đổi các cấu trúc dữ liệu phức tạp (ví dụ: biến một Array các Object thành một Object có các Key là ID của phần tử đó) chỉ bằng reduce().
+
+Arrow Functions & Từ khóa this: Hiểu sự khác biệt về ngữ cảnh (lexical scoping) của this trong Arrow function so với Normal function.
+
+Modules (ES Modules): Cách import và export (default và named), cách tổ chức các file mã nguồn độc lập.
+
+=====================================================================================================
+
+
+Trụ Cột 3: Tư Duy Lập Trình Nâng Cao
+Immutability (Tính bất biến): Trong React, bạn không bao giờ được phép chỉnh sửa trực tiếp dữ liệu cũ (ví dụ: arr.push(x) là cấm kỵ). Bạn phải học cách tạo ra vùng dữ liệu mới hoàn toàn từ dữ liệu cũ dựa trên các phương thức như Spread operator hoặc concat(), filter().
+
+Functional Programming (Lập trình hàm): Tìm hiểu về Pure Functions (hàm thuần khiết - luôn trả về cùng một kết quả với cùng một đầu vào và không gây ra tác dụng phụ / side effect). React Component thực chất chính là các Pure Functions.
+
+Xử lý bất đồng bộ nâng cao: Không chỉ biết dùng async/await, bạn cần biết cách xử lý lỗi với try/catch chuẩn chỉnh, biết dùng Promise.all() để chạy song song các API, hoặc Promise.race() để làm timeout cho request.

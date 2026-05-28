@@ -1,0 +1,13 @@
+Mục tiêu: Hiểu chính xác cách trình duyệt đọc và chạy code của bạn để không bao giờ bị bất ngờ bởi lỗi logic.
+
+Kiến thức trọng tâm:
+
+Execution Context (Bối cảnh thực thi): 
+Gồm hai giai đoạn là Creation phase (khởi tạo, cấp phát bộ nhớ) và Execution phase (chạy code).
+
+Hoisting: Bản chất tại sao có thể gọi hàm trước khi định nghĩa, sự khác biệt giữa var (bị hoisting và gán giá trị undefined) với let/const (nằm trong vùng Temporal Dead Zone - TDZ).
+
+Call Stack & Memory Heap: Nơi lưu trữ các hàm đang thực thi và nơi lưu trữ vùng nhớ của Object/Array.
+
+Bài tập thực hành: Tự viết một đoạn code phức tạp lồng ghép giữa biến var, let, function 
+và dự đoán kết quả đầu ra trước khi chạy thử trên console.

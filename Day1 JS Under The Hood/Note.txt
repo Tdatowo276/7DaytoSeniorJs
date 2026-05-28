@@ -1,0 +1,9 @@
+Định nghĩa
+
+Mỗi khi JS Engine chạy code của bạn, nó sẽ tạo ra một môi trường bao bọc lấy đoạn code đó, gọi là //Execution Context (EC)
+
+Có 2 loại EC chính
+
+Global Execution Context: Được tạo ra đầu tiên khi file JS bắt đầu chạy. Chỉ có duy nhất 1 Global EC.
+
+Function Execution Context: Mỗi khi một hàm được gọi (invoke), JS sẽ tạo ra một EC hoàn toàn mới cho riêng hàm đó để quản lý các biến bên trong nó. 
