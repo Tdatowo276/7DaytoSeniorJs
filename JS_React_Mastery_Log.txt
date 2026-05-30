@@ -1,0 +1,9 @@
+### [JS-REACT MASTERY LOG] ###
+- Cấp độ hiện tại: Hoàn thành NGÀY 1 (Execution Context & Hoisting)
+- Trạng thái: ĐÃ XONG VÀ THẤM ĐƯỢC BẢN CHẤT.
+- Kiến thức đã làm chủ: 
+  1. Quy trình 2 giai đoạn: Memory Creation và Code Execution.
+  2. Bản chất Hoisting của var (undefined), let/const (TDZ) và Function (nạp ruột).
+  3. Quy tắc tranh chấp bộ nhớ: Function thắng var, hàm sau đè hàm trước, let/const cấm trùng tên.
+- Bài tập ngày tiếp theo: Sang Ngày 2 - Scope Chain và Closure (Tìm hiểu cách hàm "giấu" biến và ghi nhớ bộ nhớ - nền tảng của useState).
+##############################
